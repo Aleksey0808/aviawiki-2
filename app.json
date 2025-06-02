@@ -1,0 +1,158 @@
+{
+  "expo": {
+    "name": "AviaBase",
+    "slug": "aviabase",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/iconIos.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/iconIos.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "googleServicesFile": "./app/GoogleService-Info.plist",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "This app requires access to your photo library to upload and display images.",
+        "NSPhotoLibraryAddUsageDescription": "This app requires permission to save images to your photo library.",
+        "NSCameraUsageDescription": "This app requires access to your camera to take photos.",
+        "NSUserTrackingUsageDescription": "This app does not collect or share personal data. Tracking permissions may be requested by third-party libraries such as AppsFlyer or Firebase for attribution or analytics purposes.",
+        "NSLocationWhenInUseUsageDescription": "This app does not use location services, but third-party libraries like AppsFlyer or Firebase may request this permission to improve performance or functionality.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app does not access your location. Location permissions may be requested by integrated libraries (e.g., AppsFlyer) but are not used directly by this app.",
+        "SKAdNetworkItems": [
+          {
+            "SKAdNetworkIdentifier": "v9wttpbfk9.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "n38lu8286q.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "cstr6suwn9.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "eqhxz8m8av.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "v9wttpbfk9.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "n38lu8286q.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "cstr6suwn9.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "eqhxz8m8av.skadnetwork"
+          }
+        ]
+      },
+      "bundleIdentifier": "com.wikisav",
+      "associatedDomains": [
+        "aviabase.onelink.me"
+      ]
+    },
+    "android": {
+      "workflow": "managed",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/iconIos.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.wikisav"
+    },
+      "permissions": [
+        "com.google.android.gms.permission.AD_ID"
+      ],
+    "googleServicesFile": "./google-services.json",
+    "web": {
+      "favicon": "./assets/iconIos.png"
+    },
+    "plugins": [
+      [
+        "onesignal-expo-plugin",
+        {
+          "mode": "production"
+        }
+      ],
+      [
+        "react-native-appsflyer",
+        {
+          "shouldUseStrictMode": false
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static",
+            "deploymentTarget": "15.1",
+            "stripDebugSymbols": true,
+            "enableBitcode": false
+          },
+          "android": {
+            "enableProguardInReleaseBuilds": true,
+            "extraGradlePlugins": {
+              "com.google.gms.google-services": "4.4.2"
+            },
+            "extraAppGradlePlugins": [
+              "com.google.gms.google-services"
+            ],
+            "extraDependencies": [
+              "implementation platform('com.google.firebase:firebase-bom:33.3.0')",
+              "implementation 'com.google.firebase:firebase-analytics'"
+            ]
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "9d5d7515-9b4c-4452-ab97-e7e0491f7a92",
+        "build": {
+          "experimental": {
+            "ios": {
+              "appExtensions": [
+                {
+                  "targetName": "OneSignalNotificationServiceExtension",
+                  "bundleIdentifier": "com.wikisav.OneSignalNotificationServiceExtension",
+                  "entitlements": {
+                    "com.apple.security.application-groups": [
+                      "group.com.wikisav.onesignal"
+                    ]
+                  }
+                },
+                {
+                  "targetName": "OneSignalNotificationServiceExtension",
+                  "bundleIdentifier": "com.wikisav.OneSignalNotificationServiceExtension",
+                  "entitlements": {
+                    "com.apple.security.application-groups": [
+                      "group.com.wikisav.onesignal"
+                    ]
+                  }
+                },
+                {
+                  "targetName": "OneSignalNotificationServiceExtension",
+                  "bundleIdentifier": "com.wikisav.OneSignalNotificationServiceExtension",
+                  "entitlements": {
+                    "com.apple.security.application-groups": [
+                      "group.com.wikisav.onesignal"
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "requestHeaders": {
+        "expo-channel-name": "aviabase"
+      },
+      "url": "https://u.expo.dev/9d5d7515-9b4c-4452-ab97-e7e0491f7a92"
+    }
+  }
+}

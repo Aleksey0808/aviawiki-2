@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1012587960947",
+    "project_id": "aviawiki2",
+    "storage_bucket": "aviawiki2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1012587960947:android:77d7874dc124aa2d412806",
+        "android_client_info": {
+          "package_name": "com.wikisav"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaA5wSq5HoKFROgHb6jsVPPGUuxJuOcVI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
