@@ -48,10 +48,11 @@ const WelcomeScreen = ({ navigation }) => {
 
   return (
       <SafeAreaView style={styles.container}>
+        <View style={styles.wrapper}>
           <Text style={[styles.stepTitle, { fontFamily: fonts.regular }]}>{stepsData[step].title}</Text>
           <Image source={stepsData[step].image} style={styles.stepImage} />
           <Text style={[styles.stepText, { fontFamily: fonts.regular }]}>{stepsData[step].text}</Text>
-
+        </View>
           <TouchableOpacity style={styles.nextButton} onPress={handleNext}>
             <Image source={stepsData[step].button} />
           </TouchableOpacity>
@@ -63,12 +64,18 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: '#101010',
-    // justifyContent: 'center', 
+    justifyContent: 'flex-start', 
     alignItems: 'center',
-    padding: 10,
+    // padding: 10,
+  },
+  wrapper: {
+    justifyContent: 'center', 
+    alignItems: 'center',
+    marginBottom: 20,
+    gap: 10,
   },
   stepTitle: {
-    fontSize: 50,
+    fontSize: 40,
     color: '#fff',
     marginTop: 40,
     fontWeight: 900,
@@ -79,16 +86,15 @@ const styles = StyleSheet.create({
     color: '#fff',
     fontWeight: 500,
     textAlign: 'center',
-    marginTop: -20,
-    marginBottom: 20,
   },
   stepImage: {
-    marginVertical: 30,
+    // marginVertical: 30,
+    width: 3000,
     resizeMode: 'contain',
   },
   nextButton: {
     marginTop: 'auto',
-    marginBottom: 40,
+    marginBottom: 60,
   },
 });
 

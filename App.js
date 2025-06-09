@@ -15,6 +15,8 @@ import FavoritesScreen from "./src/screens/FavoritesScreen";
 import ProfileScreen from "./src/screens/ProfileScreen";
 import SettingsScreen from "./src/screens/SettingsScreen";
 
+import { requestTrackingPermissionsAsync } from "expo-tracking-transparency";
+
 const Stack = createStackNavigator();
 const Tab = createBottomTabNavigator();
 
@@ -60,6 +62,18 @@ const TabNavigator = () => {
 };
 
 export default function App() {
+
+  const getPermission = async () => {
+    if (AppState.currentState === "active") {
+      await requestTrackingPermissionsAsync();
+    } else {
+      setTimeout(() => getPermission(), 100);
+    }
+  };
+
+  useEffect(() => {
+    getPermission();
+  }, []);
 
   return (
     <FavoritesProvider>
